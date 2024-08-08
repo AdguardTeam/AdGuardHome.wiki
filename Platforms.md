@@ -44,7 +44,8 @@ For the link IDs in the table below, use the following abbreviations:
     *  `l` for 64-bit MIPS LE;
     *  `i` for 32-bit MIPS;
     *  `e` for 32-bit MIPS LE;
-    *  `p` for 64-bit PowerPC.
+    *  `p` for 64-bit PowerPC;
+    *  `v` for 64-bit RISC-V.
 
 3.  The third letter stands for the OS:
 
@@ -57,8 +58,8 @@ For the link IDs in the table below, use the following abbreviations:
 TODO(a.garipov): Consider generating the table automatically.
 -->
 
-| CPU Architecture      | Darwin / macOS                                 | FreeBSD                                        | Linux                                          | OpenBSD                                        | Windows                                        |
-| --------------------: | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: | :--------------------------------------------: |
+|      CPU Architecture | Darwin / macOS                                 | FreeBSD                                        |                     Linux                      | OpenBSD                                        | Windows                                        |
+|----------------------:| :--------------------------------------------: | :--------------------------------------------: |:----------------------------------------------:| :--------------------------------------------: | :--------------------------------------------: |
 |             **AMD64** | [Release][rad]<br/>[Beta][bad]<br/>[Edge][ead] | [Release][raf]<br/>[Beta][baf]<br/>[Edge][eaf] | [Release][ral]<br/>[Beta][bal]<br/>[Edge][eal] | [Release][rao]<br/>[Beta][bao]<br/>[Edge][eao] | [Release][raw]<br/>[Beta][baw]<br/>[Edge][eaw] |
 |               **x86** |                                                | [Release][rxf]<br/>[Beta][bxf]<br/>[Edge][exf] | [Release][rxl]<br/>[Beta][bxl]<br/>[Edge][exl] |                                                | [Release][rxw]<br/>[Beta][bxw]<br/>[Edge][exw] |
 |        **64-bit ARM** | [Release][rrd]<br/>[Beta][brd]<br/>[Edge][erd] | [Release][rrf]<br/>[Beta][brf]<br/>[Edge][erf] | [Release][rrl]<br/>[Beta][brl]<br/>[Edge][erl] | [Release][rro]<br/>[Beta][bro]<br/>[Edge][ero] | [Release][rrw]<br/>[Beta][brw]<br/>[Edge][erw] |
@@ -70,6 +71,7 @@ TODO(a.garipov): Consider generating the table automatically.
 |       **32-bit MIPS** |                                                |                                                | [Release][ril]<br/>[Beta][bil]<br/>[Edge][eil] |                                                |                                                |
 |    **32-bit MIPS LE** |                                                |                                                | [Release][rel]<br/>[Beta][bel]<br/>[Edge][eel] |                                                |                                                |
 | **64-bit PowerPC LE** |                                                |                                                | [Release][rpl]<br/>[Beta][bpl]<br/>[Edge][epl] |                                                |                                                |
+|     **64-bit RISC-V** |                                                |                                                | [Release][rvl]<br/>[Beta][bvl]<br/>[Edge][evl] |                                                |                                                |
 
 [r5f]: https://static.adguard.com/adguardhome/release/AdGuardHome_freebsd_armv5.tar.gz
 [r5l]: https://static.adguard.com/adguardhome/release/AdGuardHome_linux_armv5.tar.gz
@@ -92,6 +94,7 @@ TODO(a.garipov): Consider generating the table automatically.
 [rrl]: https://static.adguard.com/adguardhome/release/AdGuardHome_linux_arm64.tar.gz
 [rro]: https://static.adguard.com/adguardhome/release/AdGuardHome_openbsd_arm64.tar.gz
 [rrw]: https://static.adguard.com/adguardhome/release/AdGuardHome_windows_arm64.zip
+[rvl]: https://static.adguard.com/adguardhome/release/AdGuardHome_linux_riscv64.tar.gz
 [rxf]: https://static.adguard.com/adguardhome/release/AdGuardHome_freebsd_386.tar.gz
 [rxl]: https://static.adguard.com/adguardhome/release/AdGuardHome_linux_386.tar.gz
 [rxw]: https://static.adguard.com/adguardhome/release/AdGuardHome_windows_386.zip
@@ -117,6 +120,7 @@ TODO(a.garipov): Consider generating the table automatically.
 [brl]: https://static.adguard.com/adguardhome/beta/AdGuardHome_linux_arm64.tar.gz
 [bro]: https://static.adguard.com/adguardhome/beta/AdGuardHome_openbsd_arm64.tar.gz
 [brw]: https://static.adguard.com/adguardhome/beta/AdGuardHome_windows_arm64.zip
+[bvl]: https://static.adguard.com/adguardhome/beta/AdGuardHome_linux_riscv64.tar.gz
 [bxf]: https://static.adguard.com/adguardhome/beta/AdGuardHome_freebsd_386.tar.gz
 [bxl]: https://static.adguard.com/adguardhome/beta/AdGuardHome_linux_386.tar.gz
 [bxw]: https://static.adguard.com/adguardhome/beta/AdGuardHome_windows_386.zip
@@ -142,6 +146,7 @@ TODO(a.garipov): Consider generating the table automatically.
 [erl]: https://static.adguard.com/adguardhome/edge/AdGuardHome_linux_arm64.tar.gz
 [ero]: https://static.adguard.com/adguardhome/edge/AdGuardHome_openbsd_arm64.tar.gz
 [erw]: https://static.adguard.com/adguardhome/edge/AdGuardHome_windows_arm64.zip
+[evl]: https://static.adguard.com/adguardhome/edge/AdGuardHome_linux_riscv64.tar.gz
 [exf]: https://static.adguard.com/adguardhome/edge/AdGuardHome_freebsd_386.tar.gz
 [exl]: https://static.adguard.com/adguardhome/edge/AdGuardHome_linux_386.tar.gz
 [exw]: https://static.adguard.com/adguardhome/edge/AdGuardHome_windows_386.zip
