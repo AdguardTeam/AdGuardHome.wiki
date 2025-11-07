@@ -687,10 +687,17 @@ Settings are stored in [YAML format](https://en.wikipedia.org/wiki/YAML), possib
       system hosts file.
     - `filtering_enabled`: Whether filtering of DNS requests based on rule
       lists should be performed.
-    - `blocking_mode`: Specifies how to block DNS requests. "nxdomain"
-      (default): respond with NXDOMAIN status; "null_ip": respond with the
-      unspecified IP address (0.0.0.0); or "custom_ip": respond with
-      `blocking_ipv4` or `blocking_ipv6`.
+    - `blocking_mode`: Specifies how to block DNS requests. The possible values
+      are:
+      - `custom_ip`: Respond with a manually set IP address of an appropriate
+        family, which are specified in `blocking_ipv4` and `blocking_ipv6`
+        properties.
+      - `default`: Respond with zero IP address (0.0.0.0 for A; :: for AAAA)
+        when blocked by Adblock-style rule; respond with the IP address
+        specified in the rule when blocked by /etc/hosts-style rule.
+      - `null_ip`: Respond with zero IP address (0.0.0.0 for A; :: for AAAA).
+      - `nxdomain`: Respond with NXDOMAIN code.
+      - `refused`: Respond with REFUSED code.
     - `blocking_ipv4`: IP address to be returned for a blocked A request if
       `blocking_mode` is set to `custom_ip`.
     - `blocking_ipv6`: IP address to be returned for a blocked AAAA request if
