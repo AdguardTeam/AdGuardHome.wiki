@@ -633,6 +633,10 @@ Settings are stored in [YAML format](https://en.wikipedia.org/wiki/YAML), possib
       the cache even when the entries are expired and also try to refresh them.
       Before **v0.108.0-b.5** the TTL for such responses is 60 seconds and since
       **v0.108.0-b.5** it's 10 seconds.
+    - `cache_optimistic_answer_ttl` (**since v0.107.70**) - Default TTL for
+      expired optimistic cache entries.
+    - `cache_optimistic_max_age` (**since v0.107.70**) - The maximum amount of
+      time that expired entries remain in the optimistic cache.
   - **Other settings**
     - `bogus_nxdomain`: Respond with `NXDOMAIN` instead of any response having
       IP addresses matching the ones from this list.  **Since v0.108.0** it also
