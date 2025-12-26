@@ -796,6 +796,8 @@ Settings are stored in [YAML format](https://en.wikipedia.org/wiki/YAML), possib
     - `ignored`: List of host names, which should not be written to log.
 
       **Since v0.107.37,** AdBlock rule syntax is supported.
+    - `ignored_enabled` (**since v0.107.72**): Indicates whether or not to
+      ignore hosts from the `ignored` list.
     - `dir_path` (**since v0.107.45**): Custom directory for storing query log
       files.
 - `statistics` (**since v0.107.24**) — Statistics settings section:
@@ -806,6 +808,8 @@ Settings are stored in [YAML format](https://en.wikipedia.org/wiki/YAML), possib
     - `ignored`: List of host names, which should not be counted.
 
       **Since v0.107.37,** AdBlock rule syntax is supported.
+    - `ignored_enabled` (**since v0.107.72**): Indicates whether or not to
+      ignore hosts from the `ignored` list.
     - `dir_path` (**since v0.107.45**): Custom directory for storing statistics.
 - `filters` — List of filters, each filter has the following values:
   - `enabled` — Current filter's status (enabled/disabled).
