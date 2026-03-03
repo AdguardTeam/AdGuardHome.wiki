@@ -1,5 +1,10 @@
  #  AdGuard Home - DNSCrypt
 
+ >  [!WARNING]
+ >  This article is outdated.  See the [up-to-date version][kb-article] in our Knowledge Base.
+
+[kb-article]: https://adguard-dns.io/kb/adguard-home/encryption/
+
  *  [Generating a Configuration file](#generate-config)
  *  [Generating a DNSCrypt stamp](#generate-stamp)
  *  [Configuring devices to use DNSCrypt](#configure-devices)

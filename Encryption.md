@@ -1,5 +1,10 @@
  #  AdGuard Home – Encryption
 
+ >  [!WARNING]
+ >  This article is outdated.  See the [up-to-date version][kb-article] in our Knowledge Base.
+
+[kb-article]: https://adguard-dns.io/kb/adguard-home/encryption/
+
 We are proud to say that AdGuard Home supports all modern DNS encryption
 protocols **out-of-the-box**:
 
