@@ -359,12 +359,14 @@ Settings are stored in [YAML format](https://en.wikipedia.org/wiki/YAML), possib
 - `bind_port` (**before v0.107.33**): Web interface IP port to listen on.
 - `http` (**since v0.107.36**): Web interface configuration.
   - `address`: Web interface IP address with port to listen on.
-  - `session_ttl`: Web session TTL is a time duration in a human-readable
-  format.  The web user will stay signed in for this amount of time.
+  - `doh` (**since v0.107.74**): DNS-over-HTTPS section:
+    - `routes`: List of HTTP route patterns for DoH requests. Default routes are: `GET /dns-query`, `POST /dns-query`, `GET /dns-query/{ClientID}`, `POST /dns-query/{ClientID}`.
+    - `insecure_enabled`: If `true`, allow DoH queries via unencrypted HTTP, for example to use with reverse proxies.
   - `pprof` (**since v0.107.33**): Profiling HTTP handler configuration.  See
   section [Profiling with pprof](#pprof).
     - `enabled`: Profiling handler status.
     - `port`: IP port to listen on.
+  - `session_ttl`: Web session TTL is a time duration in a human-readable format.  The web user will stay signed in for this amount of time.
 - `users`: Web user info.  If set to an empty list (`[]`), authentication is disabled.
   - `name`: User name.
   - `password`: BCrypt-encrypted password.
@@ -872,8 +874,7 @@ Settings are stored in [YAML format](https://en.wikipedia.org/wiki/YAML), possib
   - `dnscrypt_config_file`: The path to the DNSCrypt configuration file.
     **Must** be set if `port_dnscrypt` is not `0`.  See the [`dnscrypt`] utility
     documentation for examples of configuration generation.
-  - `allow_unencrypted_doh`: If `true`, allow DoH queries via unencrypted HTTP,
-    for example to use with reverse proxies.
+  - `allow_unencrypted_doh` (**before v0.107.74**): If `true`, allow DoH queries via unencrypted HTTP, for example to use with reverse proxies.
   - `certificate_chain`: The PEM-encoded certificates chain.
   - `strict_sni_check`: If `true`, reject connections if the client uses server
     name (in SNI) that doesn't match the one in the certificate.
