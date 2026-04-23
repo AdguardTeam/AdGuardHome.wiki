@@ -643,8 +643,7 @@ Settings are stored in [YAML format](https://en.wikipedia.org/wiki/YAML), possib
     - `bogus_nxdomain`: Respond with `NXDOMAIN` instead of any response having
       IP addresses matching the ones from this list.  **Since v0.108.0** it also
       supports CIDRs.
-    - `enable_dnssec`: Set DNSSEC flag in the outgoing DNS requests and check
-      the result.
+    - `enable_dnssec`: Defines whether the proxy should set the DO flag in the upstream requests.
     - `aaaa_disabled`: Respond with an empty answer to all `AAAA` requests.
       **Since v0.107.37** it also removes IPv6 hints from the answers to HTTPS
       queries.
