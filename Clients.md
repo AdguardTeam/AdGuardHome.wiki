@@ -1,5 +1,10 @@
  #  AdGuard Home - Configuring clients
 
+> [!WARNING]
+> This article is outdated. The latest version is now available on the [AdGuard DNS Knowledge Base][clients article] website.
+
+[clients article]: https://adguard-dns.io/kb/adguard-home/clients
+
 AdGuard Home allows flexible configuration for devices that are connected to it.
 On a basic level, you may just want to be able to distinguish them and see
 friendly names instead of naked IP addresses.  Additionally, AdGuard Home allows

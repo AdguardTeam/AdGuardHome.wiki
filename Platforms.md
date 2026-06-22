@@ -1,5 +1,10 @@
  #  AdGuard Home - Supported Platforms
 
+> [!WARNING]
+> This article is outdated. The latest version is now available on the [AdGuard DNS Knowledge Base][platforms article] website.
+
+[platforms article]: https://adguard-dns.io/kb/adguard-home/platforms
+
  *  [Changes](#changes)
  *  [Packaged releases](#releases)
  *  [Docker](#docker)
