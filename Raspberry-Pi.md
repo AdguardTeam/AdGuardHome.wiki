@@ -1,5 +1,10 @@
  #  How to install and run AdGuard Home on a Raspberry Pi
 
+ >  [!WARNING]
+ >  This article is outdated.  See the [up-to-date version][kb-article] in our Knowledge Base.
+
+[kb-article]: https://adguard-dns.io/kb/adguard-home/raspberry-pi/
+
 You can install AdGuard Home on your [Raspberry Pi][pi] and use it to filter ads
 and save traffic.  Once it is installed, you can use your AdGuard Home on any
 machine connected to the same local network.
