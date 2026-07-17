@@ -1,9 +1,9 @@
  #  Verifying AdGuard Home releases
 
 > [!WARNING]
-> This article is outdated. The latest version is now available on the [AdGuard DNS Knowledge Base][verify releases article] website.
+> This article is outdated. The latest version is now available on the [AdGuard DNS Knowledge Base][verify-releases-article] website.
 
-[verify releases article]: https://adguard-dns.io/kb/adguard-home/verify-releases
+[verify-releases-article]: https://adguard-dns.io/kb/adguard-home/running-securely/#verify-releases
 
 Since AdGuard Home v0.103.4 we sign the executable files we build so that you
 can verify they are really created by us and no one else.  Inside an archive

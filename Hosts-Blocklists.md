@@ -1,5 +1,8 @@
  #  AdGuard Home - How to write hosts blocklists
 
+> [!WARNING]
+> This article is outdated. The latest version is now available on the [AdGuard DNS Knowledge Base][filtering-rules] website.
+
  *  [Introduction](#introduction)
  *  [Basic examples](#rules-examples)
  *  [Adblock-style syntax](#adblock-style)
@@ -18,7 +21,7 @@
  *  [Domains-only syntax](#domains-only)
  *  [Hostlists compiler](#hostlists-compiler)
 
-
+[filtering-rules]: https://adguard-dns.io/kb/general/dns-filtering-syntax/
 
 ##  <a href="#introduction" id="introduction" name="introduction">Introduction</a>
 
